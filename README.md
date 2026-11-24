@@ -7,6 +7,7 @@ Projet de recherche de stage fondé sur les offres officielles de France Travail
 1. Installer Python 3.10+ et `pip install -r requirements.txt`.
 2. Copier `data/profile/my_skills.example.csv` vers `data/profile/my_skills.csv`, puis saisir **vos** compétences réelles : `skill,level,evidence`. Niveau de 1 à 5, preuve concrète obligatoire pour qu'une compétence soit comptée comme acquise. Ce fichier est ignoré par Git.
 3. Créer une application France Travail, souscrire à « Offres d'emploi v2 » et définir `FRANCETRAVAIL_CLIENT_ID` et `FRANCETRAVAIL_CLIENT_SECRET` dans l'environnement local et dans les Secrets GitHub Actions. Ne jamais les mettre dans un fichier suivi.
+   Dans le dépôt GitHub : **Settings → Secrets and variables → Actions → New repository secret**. Créer les deux secrets sous ces noms exacts, puis relancer **Actions → Fetch internship offers → Run workflow**. Le workflow ne peut pas collecter d'offres sans eux.
 4. Installer Ollama et télécharger `qwen3:8b` (ou définir `OLLAMA_MODEL`).
 
 ## Exécuter
