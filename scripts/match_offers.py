@@ -1,6 +1,7 @@
 """Deterministic match KPI. Coverage is the share of distinct required skills supported."""
 import csv
 import json
+import shutil
 import time
 import unicodedata
 from pathlib import Path
@@ -9,6 +10,7 @@ PROFILE = Path("data/profile/my_skills.csv")
 SOURCE = Path("data/offers/structured_offers.json")
 LOCAL = Path("data/offers/matches_all_local.json")
 PUBLIC = Path("docs/data/matches.json")
+LOCAL_DASHBOARD = Path("output/dashboard")
 
 
 def normalize(skill):
@@ -82,10 +84,18 @@ def main():
     results = [{**offer, **score_offer(profile, offer.get("required_skills", []))} for offer in offers]
     results.sort(key=lambda row: row["score"], reverse=True)
     LOCAL.write_text(json.dumps(build_output(results, profile), ensure_ascii=False, indent=2), encoding="utf-8")
+    local_data = build_output(results, profile)
+    local_data["profile_empty"] = not bool(profile)
+    (LOCAL_DASHBOARD / "data").mkdir(parents=True, exist_ok=True)
+    for name in ("index.html", "app.js", "style.css"):
+        shutil.copyfile(Path("docs") / name, LOCAL_DASHBOARD / name)
+    (LOCAL_DASHBOARD / "data" / "matches.json").write_text(
+        json.dumps(local_data, ensure_ascii=False, indent=2), encoding="utf-8")
     public = [offer for offer in results if offer.get("source") == "france_travail" and offer.get("publishable") is True]
-    PUBLIC.parent.mkdir(parents=True, exist_ok=True)
-    PUBLIC.write_text(json.dumps(build_output(public, profile), ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"{len(results)} offres classées ; {len(public)} publiables")
+    if public:
+        PUBLIC.parent.mkdir(parents=True, exist_ok=True)
+        PUBLIC.write_text(json.dumps(build_output(public, profile), ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"{len(results)} offres classées ; tableau local : {LOCAL_DASHBOARD}")
 
 
 if __name__ == "__main__":

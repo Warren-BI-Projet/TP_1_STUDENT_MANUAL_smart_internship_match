@@ -39,11 +39,14 @@ class ScoreOfferTests(unittest.TestCase):
                  "required_skills": ["python"]},
             ]}), encoding="utf-8")
             original_load = match_offers.load_profile
-            with patch.multiple(match_offers, PROFILE=profile, SOURCE=source, LOCAL=local, PUBLIC=public):
+            with patch.multiple(match_offers, PROFILE=profile, SOURCE=source, LOCAL=local, PUBLIC=public,
+                                LOCAL_DASHBOARD=root / "dashboard"):
                 with patch.object(match_offers, "load_profile", lambda: original_load(profile)):
                     match_offers.main()
             self.assertEqual(json.loads(local.read_text(encoding="utf-8"))["n_offers"], 2)
             self.assertEqual([o["id"] for o in json.loads(public.read_text(encoding="utf-8"))["offers"]], ["ft_1"])
+            dashboard = json.loads((root / "dashboard/data/matches.json").read_text(encoding="utf-8"))
+            self.assertEqual(dashboard["n_offers"], 2)
 
 
 if __name__ == "__main__":
