@@ -14,7 +14,7 @@ const escapeHtml = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','
 const save = () => localStorage.setItem(storageKey, JSON.stringify(applications));
 function renderOffers() {
   const filtered = offers.filter(o => o.score >= Number($('filter').value));
-  $('offers').innerHTML = filtered.length ? filtered.map(o => `<article class="offer"><div><h3>${escapeHtml(o.title)}</h3><p>${escapeHtml(o.company || 'Entreprise non indiquée')} · ${escapeHtml(o.location || 'Lieu non indiqué')}</p><div class="skills">${o.required_skills?.length ? `<b>Acquises :</b> ${escapeHtml((o.matched || []).join(', ') || 'aucune')}<br><em>À développer :</em> ${escapeHtml((o.gaps || []).join(', ') || 'aucune')}` : 'Aucune compétence extraite : offre à examiner manuellement.'}</div>${o.url && /^https?:\/\//.test(o.url) ? `<p><a href="${escapeHtml(o.url)}" target="_blank" rel="noopener noreferrer">Voir l’offre ↗</a></p>` : ''}</div><span class="badge">${percent(o.score)}</span></article>`).join('') : '<p>Aucune offre pour ce filtre.</p>';
+  $('offers').innerHTML = filtered.length ? filtered.map(o => `<article class="offer"><div><h3>${escapeHtml(o.title)}</h3><p>${escapeHtml(o.company || 'Entreprise non indiquée')} · ${escapeHtml(o.location || 'Lieu non indiqué')}</p><div class="skills">${o.required_skills?.length ? `<b>Acquises :</b> ${escapeHtml((o.matched || []).join(', ') || 'aucune')}<br><em>À développer :</em> ${escapeHtml((o.gaps || []).join(', ') || 'aucune')}` : 'Aucune compétence extraite : offre à examiner manuellement.'}</div>${o.description_is_excerpt ? '<p class="hint">Analyse basée sur un extrait : consultez l’annonce complète.</p>' : ''}${o.url && /^https?:\/\//.test(o.url) ? `<p><a href="${escapeHtml(o.url)}" target="_blank" rel="noopener noreferrer">Voir l’offre ↗</a></p>` : ''}</div><span class="badge">${percent(o.score)}</span></article>`).join('') : '<p>Aucune offre pour ce filtre.</p>';
 }
 function renderApplications() {
   const sent = applications.length;
@@ -30,7 +30,7 @@ function renderData(data) {
   $('median').textContent = scores.length ? percent((scores[Math.floor((scores.length-1)/2)] + scores[Math.floor(scores.length/2)]) / 2) : '—';
   $('high').textContent = offers.filter(o => o.score >= .7).length;
   $('updated').textContent = data.generated_at ? `Actualisé : ${new Date(data.generated_at).toLocaleDateString('fr-FR')}` : '';
-  const sourceNames = {france_travail: 'France Travail', screeningpass: 'Screeningpass', demo: 'exemples fictifs'};
+  const sourceNames = {france_travail: 'France Travail', screeningpass: 'Screeningpass', jooble: 'Jooble', demo: 'exemples fictifs'};
   const sourceCounts = {};
   offers.forEach(o => { const name = sourceNames[o.source] || 'Autre source'; sourceCounts[name] = (sourceCounts[name] || 0) + 1; });
   $('sources').textContent = Object.entries(sourceCounts).map(([name, count]) => `${count} ${name}`).join(' · ') || 'Aucune offre';

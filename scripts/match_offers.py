@@ -78,7 +78,7 @@ def build_output(results, profile):
     }
 
 
-def main():
+def main(publish_jooble=False):
     profile = load_profile()
     offers = json.loads(SOURCE.read_text(encoding="utf-8"))["offers"]
     results = [{**offer, **score_offer(profile, offer.get("required_skills", []))} for offer in offers]
@@ -91,7 +91,8 @@ def main():
         shutil.copyfile(Path("docs") / name, LOCAL_DASHBOARD / name)
     (LOCAL_DASHBOARD / "data" / "matches.json").write_text(
         json.dumps(local_data, ensure_ascii=False, indent=2), encoding="utf-8")
-    public = [offer for offer in results if offer.get("source") == "france_travail" and offer.get("publishable") is True]
+    allowed_sources = {"france_travail"} | ({"jooble"} if publish_jooble else set())
+    public = [offer for offer in results if offer.get("source") in allowed_sources and offer.get("publishable") is True]
     if public:
         PUBLIC.parent.mkdir(parents=True, exist_ok=True)
         PUBLIC.write_text(json.dumps(build_output(public, profile), ensure_ascii=False, indent=2), encoding="utf-8")

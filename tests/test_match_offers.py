@@ -48,6 +48,19 @@ class ScoreOfferTests(unittest.TestCase):
             dashboard = json.loads((root / "dashboard/data/matches.json").read_text(encoding="utf-8"))
             self.assertEqual(dashboard["n_offers"], 2)
 
+    def test_jooble_publication_is_explicit(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            source, local, public = root / "structured.json", root / "local.json", root / "public.json"
+            source.write_text(json.dumps({"offers": [{"id": "jooble_1", "source": "jooble",
+                                                     "publishable": True, "required_skills": []}]}), encoding="utf-8")
+            with patch.multiple(match_offers, SOURCE=source, LOCAL=local, PUBLIC=public,
+                                LOCAL_DASHBOARD=root / "dashboard"), patch.object(match_offers, "load_profile", return_value={}):
+                match_offers.main()
+                self.assertFalse(public.exists())
+                match_offers.main(publish_jooble=True)
+            self.assertEqual(json.loads(public.read_text(encoding="utf-8"))["offers"][0]["source"], "jooble")
+
 
 if __name__ == "__main__":
     unittest.main()
