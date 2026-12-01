@@ -1,8 +1,93 @@
 {
-  "generated_at": null,
-  "n_offers": 0,
-  "offers": [],
-  "top_skill_gaps": [],
+  "generated_at": "2026-12-01T08:36:35Z",
+  "n_offers": 2,
+  "offers": [
+    {
+      "id": "jooble_-7978663509075904378",
+      "source": "jooble",
+      "title": "Stage informatique : numérisation d'un atelier de production F/H",
+      "company": "MBDA",
+      "location": "Saint-Florent-sur-Cher, Cher",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/jdp/-7978663509075904378",
+      "date_posted": "2026-11-30T00:00:00.0000000",
+      "publishable": true,
+      "required_skills": [
+        "conception",
+        "développement",
+        "qualification",
+        "production"
+      ],
+      "responsibilities": [
+        "conception",
+        "développement",
+        "qualification",
+        "production"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "conception",
+        "développement",
+        "qualification",
+        "production"
+      ]
+    },
+    {
+      "id": "jooble_7849166867612865998",
+      "source": "jooble",
+      "title": "Stage - Technicien - Développeur Web - (H/F)",
+      "company": "THALES",
+      "location": "Cannes, Alpes-Maritimes",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/7849166867612865998",
+      "date_posted": "2026-11-02T20:09:49.5730000",
+      "publishable": true,
+      "required_skills": [
+        "informatique",
+        "développeur Web"
+      ],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "informatique",
+        "développeur Web"
+      ]
+    }
+  ],
+  "top_skill_gaps": [
+    {
+      "skill": "conception",
+      "count": 1
+    },
+    {
+      "skill": "développement",
+      "count": 1
+    },
+    {
+      "skill": "qualification",
+      "count": 1
+    },
+    {
+      "skill": "production",
+      "count": 1
+    },
+    {
+      "skill": "informatique",
+      "count": 1
+    },
+    {
+      "skill": "développeur Web",
+      "count": 1
+    }
+  ],
   "top_matched_skills": [],
   "n_offers_with_compensation": 0
 }
