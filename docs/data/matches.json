@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-01T08:36:35Z",
-  "n_offers": 2,
+  "generated_at": "2026-12-01T08:48:50Z",
+  "n_offers": 25,
   "offers": [
+    {
+      "id": "jooble_1748408771832985235",
+      "source": "jooble",
+      "title": "STAGE - Data Analyst / Développeur SQL - F/H",
+      "company": "THALES",
+      "location": "Châtellerault, Vienne",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/1748408771832985235",
+      "date_posted": "2026-11-20T20:09:57.0800000",
+      "publishable": true,
+      "required_skills": [
+        "SQL",
+        "Power BI",
+        "Excel / VBA"
+      ],
+      "responsibilities": [
+        "analyse de données"
+      ],
+      "experience_required": "Bac+4/Bac+5",
+      "compensation_mentioned": null,
+      "score": 0.5867,
+      "coverage": 0.6667,
+      "matched": [
+        "SQL",
+        "Power BI"
+      ],
+      "gaps": [
+        "Excel / VBA"
+      ]
+    },
     {
       "id": "jooble_-7978663509075904378",
       "source": "jooble",
@@ -13,16 +43,15 @@
       "date_posted": "2026-11-30T00:00:00.0000000",
       "publishable": true,
       "required_skills": [
-        "conception",
-        "développement",
-        "qualification",
+        "informatique",
+        "numérisation",
         "production"
       ],
       "responsibilities": [
-        "conception",
-        "développement",
-        "qualification",
-        "production"
+        "concevoir",
+        "développer",
+        "qualifier",
+        "produire"
       ],
       "experience_required": null,
       "compensation_mentioned": null,
@@ -30,9 +59,8 @@
       "coverage": 0.0,
       "matched": [],
       "gaps": [
-        "conception",
-        "développement",
-        "qualification",
+        "informatique",
+        "numérisation",
         "production"
       ]
     },
@@ -47,8 +75,8 @@
       "date_posted": "2026-11-02T20:09:49.5730000",
       "publishable": true,
       "required_skills": [
-        "informatique",
-        "développeur Web"
+        "formation de niveau BAC+3",
+        "spécialisation en développement web"
       ],
       "responsibilities": [],
       "experience_required": null,
@@ -57,22 +85,683 @@
       "coverage": 0.0,
       "matched": [],
       "gaps": [
+        "formation de niveau BAC+3",
+        "spécialisation en développement web"
+      ]
+    },
+    {
+      "id": "jooble_3004106491032614378",
+      "source": "jooble",
+      "title": "Stage - développeur logiciel & solutions ia (f/h) - perpignan (CDI)",
+      "company": "BPCE Solutions Informatiques",
+      "location": "Saint-Estève, Pyrénées-Orientales",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/jdp/3004106491032614378",
+      "date_posted": "2026-11-30T00:00:00.0000000",
+      "publishable": true,
+      "required_skills": [
+        "Développement",
+        "Connaissance de la plateforme Financement",
+        "Connaissance de Python",
+        "Connaissance de la base de données"
+      ],
+      "responsibilities": [
+        "Intégration de la plateforme Financement",
+        "Développement de fonctionnalités",
+        "Test et validation"
+      ],
+      "experience_required": "2 ans",
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Développement",
+        "Connaissance de la plateforme Financement",
+        "Connaissance de Python",
+        "Connaissance de la base de données"
+      ]
+    },
+    {
+      "id": "jooble_6881105131163630338",
+      "source": "jooble",
+      "title": "STAGE - Technicienne / Technicien informatique",
+      "company": "ArianeGroup",
+      "location": "Le Haillan, Gironde",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/6881105131163630338",
+      "date_posted": "2026-10-12T08:09:44.5400000",
+      "publishable": true,
+      "required_skills": [
         "informatique",
-        "développeur Web"
+        "études de faisabilité",
+        "migration de système",
+        "photogrammétrie"
+      ],
+      "responsibilities": [
+        "réaliser une étude de faisabilité",
+        "migration d'un système de Photogrammétrie"
+      ],
+      "experience_required": "null",
+      "compensation_mentioned": "null",
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "informatique",
+        "études de faisabilité",
+        "migration de système",
+        "photogrammétrie"
+      ]
+    },
+    {
+      "id": "jooble_7709595351158637821",
+      "source": "jooble",
+      "title": "STAGE - Ingénieure / Ingénieur en Informatique et Data appliqué à la Maintenance Prédictive",
+      "company": "ArianeGroup",
+      "location": "Saint-Médard-en-Jalles, Gironde",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/7709595351158637821",
+      "date_posted": "2026-11-25T08:10:16.2170000",
+      "publishable": true,
+      "required_skills": [
+        "Ingenieur",
+        "Ingenieure",
+        "Informatique",
+        "Data"
+      ],
+      "responsibilities": [
+        "Maintenance",
+        "Prédictive",
+        "Industrie"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Ingenieur",
+        "Ingenieure",
+        "Informatique",
+        "Data"
+      ]
+    },
+    {
+      "id": "jooble_753305318206526642",
+      "source": "jooble",
+      "title": "STAGE - Développeuse / développeur d’un outil numérique de pilotage des activités d’essais",
+      "company": "ArianeGroup",
+      "location": "Les Mureaux, Yvelines",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/753305318206526642",
+      "date_posted": "2026-10-12T08:09:44.2000000",
+      "publishable": true,
+      "required_skills": [
+        "connaissance de langages de programmation",
+        "connaissance de bases de données",
+        "connaissance de frameworks",
+        "connaissance de développement web"
+      ],
+      "responsibilities": [
+        "realiser des projets de développement",
+        "collaborer avec l'équipe de développement",
+        "assurer la qualité des codes",
+        "maitriser les outils de développement"
+      ],
+      "experience_required": "expérience de 3 ans dans le domaine du développement logiciel",
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "connaissance de langages de programmation",
+        "connaissance de bases de données",
+        "connaissance de frameworks",
+        "connaissance de développement web"
+      ]
+    },
+    {
+      "id": "jooble_8494148506058238568",
+      "source": "jooble",
+      "title": "STAGE - Ingénieure / Ingénieur informatique",
+      "company": "ArianeGroup",
+      "location": "Vernon, Eure",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/8494148506058238568",
+      "date_posted": "2026-11-25T08:10:15.7870000",
+      "publishable": true,
+      "required_skills": [
+        "Ingénieure",
+        "Ingénieur informatique"
+      ],
+      "responsibilities": [
+        "Métrologie",
+        "Qualité"
+      ],
+      "experience_required": "null",
+      "compensation_mentioned": "null",
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Ingénieure",
+        "Ingénieur informatique"
+      ]
+    },
+    {
+      "id": "jooble_-3789071128034100459",
+      "source": "jooble",
+      "title": "STAGE - Ingénieure / Ingénieur Logiciel : Optimisation temps réel pour le logiciel des Stations Sol",
+      "company": "ArianeGroup",
+      "location": "Saint-Médard-en-Jalles, Gironde",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/-3789071128034100459",
+      "date_posted": "2026-10-20T08:10:17.6200000",
+      "publishable": true,
+      "required_skills": [
+        "Ingénieure",
+        "Ingénieur logiciel",
+        "électronique"
+      ],
+      "responsibilities": [
+        "station sol d'observation de l'espace"
+      ],
+      "experience_required": "null",
+      "compensation_mentioned": "null",
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Ingénieure",
+        "Ingénieur logiciel",
+        "électronique"
+      ]
+    },
+    {
+      "id": "jooble_-6924941643794315247",
+      "source": "jooble",
+      "title": "Stage - Développeur H/F",
+      "company": "BNP PARIBAS",
+      "location": "Nanterre, 92000",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/-6924941643794315247",
+      "date_posted": "2026-11-30T20:10:00.3870000",
+      "publishable": true,
+      "required_skills": [
+        "spécifications",
+        "RNCP",
+        "école d'Informatique"
+      ],
+      "responsibilities": [
+        "prendre en compte"
+      ],
+      "experience_required": "Master ou équivalent (>4 ans)",
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "spécifications",
+        "RNCP",
+        "école d'Informatique"
+      ]
+    },
+    {
+      "id": "jooble_-8653638917424390618",
+      "source": "jooble",
+      "title": "STAGE - Développeur - Evolution de la brique amont de téléphonie (F/H) - RENNES (CDI)",
+      "company": "BPCE Solutions Informatiques",
+      "location": "Saint-Jacques-de-la-Lande, Ille-et-Vilaine",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/jdp/-8653638917424390618",
+      "date_posted": "2026-11-30T00:00:00.0000000",
+      "publishable": true,
+      "required_skills": [
+        "développement informatique"
+      ],
+      "responsibilities": [
+        "stage dans le cadre de vos études supérieures"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "développement informatique"
+      ]
+    },
+    {
+      "id": "jooble_1455080740925241118",
+      "source": "jooble",
+      "title": "STAGE- Ingénieure / Ingénieur Informatique embarqué - Domaine Spatial",
+      "company": "ArianeGroup",
+      "location": "Les Mureaux, Yvelines",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/1455080740925241118",
+      "date_posted": "2026-11-26T08:09:51.8230000",
+      "publishable": true,
+      "required_skills": [
+        "informatique"
+      ],
+      "responsibilities": [
+        "Développer des compétences"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "informatique"
+      ]
+    },
+    {
+      "id": "jooble_7009034663742551543",
+      "source": "jooble",
+      "title": "Stagiaire développeur android (h/f) (Intérim)",
+      "company": "Engie",
+      "location": "Saint-Denis",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/jdp/7009034663742551543",
+      "date_posted": "2026-11-30T00:00:00.0000000",
+      "publishable": true,
+      "required_skills": [
+        "Android (Kotlin)",
+        "développement informatique"
+      ],
+      "responsibilities": [
+        "apprendre en binôme"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Android (Kotlin)",
+        "développement informatique"
+      ]
+    },
+    {
+      "id": "jooble_-7893491567136435677",
+      "source": "jooble",
+      "title": "STAGE - Ingénieure / Ingénieur Développement Software - Logiciel de validation",
+      "company": "ArianeGroup",
+      "location": "Saint-Médard-en-Jalles, Gironde",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/-7893491567136435677",
+      "date_posted": "2026-10-19T08:09:45.5930000",
+      "publishable": true,
+      "required_skills": [
+        "Master 2 informatique",
+        "Génie Logiciel",
+        "École d'Ingénieur spécialisée"
+      ],
+      "responsibilities": [
+        "stage",
+        "développement"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Master 2 informatique",
+        "Génie Logiciel",
+        "École d'Ingénieur spécialisée"
+      ]
+    },
+    {
+      "id": "jooble_-6474613096464156056",
+      "source": "jooble",
+      "title": "STAGE - Ingénieure / Ingénieur en développement logiciel pour l’exploitation de données",
+      "company": "ArianeGroup",
+      "location": "Les Mureaux, Yvelines",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/-6474613096464156056",
+      "date_posted": "2026-11-04T08:09:44.5670000",
+      "publishable": true,
+      "required_skills": [
+        "informatique"
+      ],
+      "responsibilities": [
+        "maîtrise d'un ou plusieurs langages de programmation"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "informatique"
+      ]
+    },
+    {
+      "id": "jooble_6033612475000591936",
+      "source": "jooble",
+      "title": "STAGE- Ingénieure / Ingénieur Développement d’un Support Package pour la programmation d'un calculateur embarqué",
+      "company": "ArianeGroup",
+      "location": "Les Mureaux, Yvelines",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/6033612475000591936",
+      "date_posted": "2026-11-03T08:09:46.3200000",
+      "publishable": true,
+      "required_skills": [
+        "Ingénieur",
+        "Ingénieure",
+        "Simulink",
+        "Support Package",
+        "Calculateur embarqué"
+      ],
+      "responsibilities": [
+        "Développement d'un Support Package",
+        "Programmation d'un calculateur embarqué",
+        "Développement dans un environnement Simulink"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Ingénieur",
+        "Ingénieure",
+        "Simulink",
+        "Support Package",
+        "Calculateur embarqué"
+      ]
+    },
+    {
+      "id": "jooble_2668116493913704545",
+      "source": "jooble",
+      "title": "STAGE - Ingénieure / Ingénieur Développement Software - Evolution de logiciel de simulation",
+      "company": "ArianeGroup",
+      "location": "Saint-Médard-en-Jalles, Gironde",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/2668116493913704545",
+      "date_posted": "2026-10-19T08:09:45.5600000",
+      "publishable": true,
+      "required_skills": [
+        "Génie Logiciel",
+        "Informatique"
+      ],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Génie Logiciel",
+        "Informatique"
+      ]
+    },
+    {
+      "id": "jooble_7587753114600226124",
+      "source": "jooble",
+      "title": "STAGE - Ingénieure / Ingénieur Analyste - Développement d’outils d’analyse de signaux et de calculs thermodynamiques pour moteurs fusées",
+      "company": "ArianeGroup",
+      "location": "Vernon, Eure",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/7587753114600226124",
+      "date_posted": "2026-11-11T08:09:45.9800000",
+      "publishable": true,
+      "required_skills": [
+        "Informatique",
+        "Aéronautique/Spatial"
+      ],
+      "responsibilities": [
+        "stage",
+        "prépare un diplôme BAC +5",
+        "développer des connaissances en informatique",
+        "analyser des données",
+        "concevoir des solutions",
+        "soutenir l'équipe"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Informatique",
+        "Aéronautique/Spatial"
+      ]
+    },
+    {
+      "id": "jooble_-2100368841159979225",
+      "source": "jooble",
+      "title": "STAGE - Ingénieure / Ingénieur Développement d'Applications de Supervision",
+      "company": "ArianeGroup",
+      "location": "Les Mureaux, Yvelines",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/-2100368841159979225",
+      "date_posted": "2026-10-20T08:10:17.6600000",
+      "publishable": true,
+      "required_skills": [
+        "Informatique",
+        "Génie Logiciel",
+        "Domaine similaire"
+      ],
+      "responsibilities": [
+        "Développement",
+        "Stage"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Informatique",
+        "Génie Logiciel",
+        "Domaine similaire"
+      ]
+    },
+    {
+      "id": "jooble_-9065649574035778348",
+      "source": "jooble",
+      "title": "Stage - Ingénieur(e) Machine Learning et Informatique H/F",
+      "company": "CHANTIERS DE L'ATLANTIQUE",
+      "location": "Saint-Nazaire, 44600",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/-9065649574035778348",
+      "date_posted": "2026-12-01T00:10:17.0470000",
+      "publishable": true,
+      "required_skills": [
+        "developpement",
+        "ingénieur"
+      ],
+      "responsibilities": [
+        "Proposer une architecture et des recommandations techniques pour de futurs développements"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "developpement",
+        "ingénieur"
+      ]
+    },
+    {
+      "id": "jooble_6022705487208753347",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur Devops - outils SAST / DAST (H/F)",
+      "company": "THALES",
+      "location": "Paris",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/6022705487208753347",
+      "date_posted": "2026-11-26T20:09:41.3730000",
+      "publishable": true,
+      "required_skills": [
+        "Kubernetes",
+        "Conteneurs",
+        "Développement (en Go, Python)"
+      ],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Kubernetes",
+        "Conteneurs",
+        "Développement (en Go, Python)"
+      ]
+    },
+    {
+      "id": "jooble_-6687238837040796690",
+      "source": "jooble",
+      "title": "STAGE - Ingénieure / Ingénieur GNC - développement d’algorithmes de contrôle en présence d’actionneurs non-linéaires",
+      "company": "ArianeGroup",
+      "location": "Les Mureaux, Yvelines",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/-6687238837040796690",
+      "date_posted": "2026-11-07T08:09:28.3670000",
+      "publishable": true,
+      "required_skills": [
+        "Ingénieure",
+        "GNC"
+      ],
+      "responsibilities": [
+        "Conception et validation des algorithmes embarqués de contrôle"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Ingénieure",
+        "GNC"
+      ]
+    },
+    {
+      "id": "jooble_-575090516421149160",
+      "source": "jooble",
+      "title": "Stage Informatique : Exploitation de données de flux Supply Chain F/H",
+      "company": "MBDA",
+      "location": "Saint-Doulchard, Cher",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/jdp/-575090516421149160",
+      "date_posted": "2026-11-30T00:00:00.0000000",
+      "publishable": true,
+      "required_skills": [
+        "connaissance de bases de données",
+        "connaissance de Python",
+        "connaissance de technologies de stockage de données",
+        "connaissance de technologies de stockage de flux"
+      ],
+      "responsibilities": [
+        "exploitation de données de flux Supply Chain"
+      ],
+      "experience_required": "Expérience de 1 à 2 ans",
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "connaissance de bases de données",
+        "connaissance de Python",
+        "connaissance de technologies de stockage de données",
+        "connaissance de technologies de stockage de flux"
+      ]
+    },
+    {
+      "id": "jooble_1343226614846224937",
+      "source": "jooble",
+      "title": "Développeur(se) de logiciels — Stagiaire, ALMT Risque",
+      "company": "BNP Paribas",
+      "location": "Canton de Montréal, Aude",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/jdp/1343226614846224937",
+      "date_posted": "2026-10-24T19:40:20.0070000",
+      "publishable": true,
+      "required_skills": [
+        "Finance",
+        "Data Science",
+        "Informatique"
+      ],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Finance",
+        "Data Science",
+        "Informatique"
+      ]
+    },
+    {
+      "id": "jooble_4921217335829781156",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur Cloud DevOps & IA Agentique F/H",
+      "company": "THALES",
+      "location": "Rennes",
+      "description_is_excerpt": true,
+      "url": "https://fr.jooble.org/away/4921217335829781156",
+      "date_posted": "2026-11-02T16:09:42.8600000",
+      "publishable": true,
+      "required_skills": [
+        "diagnostic",
+        "résolution d'incidents",
+        "collaboration"
+      ],
+      "responsibilities": [
+        "travailler en collaboration avec l'équipe Cloud / DevOps",
+        "évaluation et mise en place d'un agent intelligent"
+      ],
+      "experience_required": "null",
+      "compensation_mentioned": "null",
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "diagnostic",
+        "résolution d'incidents",
+        "collaboration"
       ]
     }
   ],
   "top_skill_gaps": [
     {
-      "skill": "conception",
+      "skill": "Informatique",
+      "count": 5
+    },
+    {
+      "skill": "informatique",
+      "count": 4
+    },
+    {
+      "skill": "Ingénieure",
+      "count": 4
+    },
+    {
+      "skill": "Génie Logiciel",
+      "count": 3
+    },
+    {
+      "skill": "connaissance de bases de données",
+      "count": 2
+    },
+    {
+      "skill": "développement informatique",
+      "count": 2
+    },
+    {
+      "skill": "Excel / VBA",
       "count": 1
     },
     {
-      "skill": "développement",
-      "count": 1
-    },
-    {
-      "skill": "qualification",
+      "skill": "numérisation",
       "count": 1
     },
     {
@@ -80,14 +769,21 @@
       "count": 1
     },
     {
-      "skill": "informatique",
-      "count": 1
-    },
-    {
-      "skill": "développeur Web",
+      "skill": "formation de niveau BAC+3",
       "count": 1
     }
   ],
-  "top_matched_skills": [],
-  "n_offers_with_compensation": 0
+  "top_matched_skills": [
+    {
+      "skill": "SQL",
+      "count": 1,
+      "level": 3
+    },
+    {
+      "skill": "Power BI",
+      "count": 1,
+      "level": 3
+    }
+  ],
+  "n_offers_with_compensation": 4
 }
